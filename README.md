@@ -179,6 +179,6 @@ use with page numbers rather than summarised:
 
 Neither book is included in this repository.
 
-## Licence
+## License
 
 GPL-3.0. See [LICENSE](LICENSE).
